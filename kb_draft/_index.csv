@@ -1,0 +1,62 @@
+ticket,title,type,result,notes
+09179,User Access - Enterprise Project and Sales Modules,authorization,written,Exact error message not provided; Specific role names or configuration details not disclosed
+09113,Process 2 and 3 is not working,data,written,Exact item numbers; Sales order number; Specific API configuration details
+09185,Billing error - Pricing error in document,data,written,System-specific behavior for zero-value entries; Exact financial reporting impact of temporary prices
+09184,Sales order is blocked for delivery: No Export Documents,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09178,process 2 not working for so160,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09157,Error: Incomplete Sales Order,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09143,PMG ID: Balance Differences Between Ledger 0L and Ledger 2L – April Opening Balances,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09142,PMG ID: Remaining 2% Withholding Tax in Customer Open Items – Journal Entry 1400000069,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09134,Need help to Post FA and Depreciation adjustments to matched with our legacy system.,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09126,New Customers in Customer Classification,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09101,Clarification on Supplier Down Payment Clearing - Journal Entry 1500001001 seems to be incorrect,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09086,Sales order items & Incoming Sales orders report loading error,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09207,Run costing for Production new part,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09200,AVYK900431-GL: 10010000 blocked for posting,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09199,User Access and Roles,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09198,TR from customised tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09193,Manage Posting Period,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09191,Hide Vendor code on Sales Documents,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09190,PMG ID: Retrigger-Service Entry Sheet Approval / Service Entry Sheet Approval Release Workflow Error,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09189,TR from customised tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09187,TR from customised tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09183,Unable to post the G/L manual clearing transaction,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09182,"cannot find ""Manage Tax Rate-Sale"" in SAP",,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09181,AVYK900423: New G/L 11001300 creation,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09180,Transfer AuC to Asset for Company code 2210,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09177,Customised Tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09174,PMG ID: Mandatory Condition TID1 Missing in Sales Quotation IDQ0002909,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09173,JE attachement and field,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09169,TR from customised tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09165,New Customers in Customer Classification Refer #9126,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09164,AVYK900418 - Create a new G/L account,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09163,Customer Portal Report - Data Mismatch Issue for Mui and Lewis,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09162,Custom Fields for VA Supplier Integration,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09161,PMG CN - approval notification.,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09160,SAP Receipt Form,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09155,Tax issue for Taiwan company code,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09145,Item Text - Pick/Pack Instructions field,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09140,The PO print form is missing the Branch information (Ref: 9099),,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09139,RPA Recon Order Classification,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09133,Unassigned Accounts,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09130,"Unable to post manually/Journal, missing cost element",,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09127,"China - PO Rounding, PO Amount, Scroll Bar & Notification Message",,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09116,Closed period for Oct but transaction still able posted,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09111,TR from customised tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09110,Closed October to December 2025 Posting Periods,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09108,New User - RPA Process Authorization,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09104,Clarification on GR/IR Account Clearing Process,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09100,TR from customised tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09099,The PO print form is missing the Branch information.,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09097,ZSOR report without PO info,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09096,Project Enterprise Access Error,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09095,Multiple Withholding Tax Assignments,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09094,TR from customised tenant,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09093,Error run Revenue Recognition,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09092,Guidance on Recording of SGD Purchased from Mizuho Bank Using USD,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09091,Issue with Service Entry Sheet Approval – Automatic Release Workflow Error,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09087,Create new material,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09084,User SAMPSON.LOW,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09082,Vanguard/SAP System Recovery Plan – RTO and RPO for Cloud System,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09080,Create new user ID,,failed,404 Client Error: Not Found for url: http://localhost:11434/api/chat
+09184,Sales order is blocked for delivery: No Export Documents,data,skipped,"The issue was resolved by manually removing header-level blocking reasons from specific sales orders, which is a one-off action tied to the customer's specific configuration and manual updates. Generalizable steps would require additional context not provided in the ticket."

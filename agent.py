@@ -48,7 +48,7 @@ def process_ticket(t, teams, write):
     confident = suggested is not None and route.get("confidence", 0) >= CONFIDENCE_THRESHOLD
     move = confident and suggested != current
 
-    esc = html.escape
+   esc = html.escape
     parts = [f"<p><b>{NOTE_MARKER}</b></p>"]
     if suggested is not None:
         line = (f"Suggested team: {team_names[suggested]} (confidence {route['confidence']:.2f}). "
@@ -57,11 +57,25 @@ def process_ticket(t, teams, write):
             line += " Confidence is low, so the team was NOT changed."
         parts.append(f"<p><i>{esc(line)}</i></p>")
     if not draft.get("can_answer"):
-        parts.append("<p><i>No clear answer found in the knowledge base. Please check before replying.</i></p>")
+        parts.append("<p><i>No matching knowledge base entry found. Please check before replying.</i></p>")
     parts.append("<hr/><p><b>Draft reply (copy below)</b></p>")
     parts.append("<p>" + esc(draft.get("reply", "")).replace("\n", "<br/>") + "</p><hr/>")
-    if draft.get("sources"):
-        parts.append(f"<p><i>Based on: {esc(', '.join(draft['sources']))}</i></p>")
+    
+    matches = draft.get("matches", [])
+    used = set(draft.get("sources", []))
+    best = next((m for m in matches if m["ticket"] in used), None)
+    if best:
+        parts.append("<p><b>Internal analysis (not for the customer)</b></p>")
+        parts.append(f"<p>Best match: ticket {esc(best['ticket'])}, {esc(best['title'])} "
+                     f"(similarity {best['score']:.2f})</p>")
+        if best["cause"] and best["cause"] != "Not stated":
+            parts.append(f"<p><i>Likely cause:</i> {esc(best['cause'])}</p>")
+        if best["internal_steps"]:
+            parts.append("<p><i>Internal steps:</i></p><ol>"
+                         + "".join(f"<li>{esc(s)}</li>" for s in best["internal_steps"]) + "</ol>")
+        others = [f"{x['ticket']} ({x['score']:.2f})" for x in matches if x is not best]
+        if others:
+            parts.append("<p><i>Other similar tickets:</i> " + esc(", ".join(others)) + "</p>")
     note = "".join(parts)
 
     print(f"  route: {route}")

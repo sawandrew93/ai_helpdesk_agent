@@ -1,1 +1,25 @@
 .env
+*.csv
+
+# Runtime state and databases (never commit)
+state.json
+agent_state.db
+feedback.db
+.kb_embeddings.json
+
+# Knowledge-base work queues and archives
+kb_draft/
+kb_suggestions/
+kb_rejected/
+kb_archive/
+*.review.txt
+
+# Logs and failure lists
+processing.log
+agent.log
+failed_*.txt
+
+# Local-only files
+redact_terms.txt
+__pycache__/
+.venv/

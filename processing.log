@@ -139,3 +139,393 @@
 2026-12-13 21:56:00,225 [INFO] [1/57] 09184 sending to model...
 2026-12-13 21:59:54,708 [INFO] [1/57] 09184 written: 3 review note(s) (234s) | elapsed 3m54s | ETA 3h38m
 2026-12-13 21:59:54,709 [INFO] [2/57] 09178 sending to model...
+2026-12-15 09:29:08,060 [WARNING] Could not list models from http://127.0.0.1:1234/v1: HTTPConnectionPool(host='127.0.0.1', port=1234): Max retries exceeded with url: /v1/models (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=1234): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-12-15 09:30:56,737 [INFO] Using http://127.0.0.1:1234/v1 with model 'gpt-oss-20b' (response_format=json_schema, no_think=False)
+2026-12-15 09:30:56,746 [INFO] 4 articles already in 'kb_draft'. Tickets with an existing file are skipped.
+2026-12-15 09:30:56,748 [INFO] Processing ticket 5 of 60...
+2026-12-15 09:33:36,550 [INFO] SUCCESS - Ticket 09178: process 2 not working for so160
+2026-12-15 09:33:36,570 [WARNING] Ticket 09178: removed unsupported step (36%): 'Verify that the sales order has only one purchase requisition linked; delete or merge any duplicates.'
+2026-12-15 09:33:36,571 [WARNING] Ticket 09178: removed unsupported step (33%): 'Create a new sales order with the correct configuration.'
+2026-12-15 09:33:36,571 [WARNING] Ticket 09178: removed unsupported step (40%): 'Run Process 2 on the newly created sales order.'
+2026-12-15 09:33:36,659 [INFO] Processing ticket 6 of 60...
+2026-12-15 09:34:15,448 [WARNING] Interrupted by user (Ctrl+C).
+2026-12-15 10:49:19,998 [WARNING] Could not list models from http://localhost:11434/v1: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /v1/models (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-12-15 11:02:09,029 [INFO] SUCCESS - Ticket 00008: Cannot connect to server
+2026-12-15 11:02:09,034 [WARNING] Ticket 00008: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you are seeing a "Cannot connect to server" message when opening the application and will look into the cause.'
+2026-12-15 11:05:33,918 [INFO] SUCCESS - Ticket 00008: Cannot connect to server
+2026-12-15 11:08:22,636 [INFO] SUCCESS - Ticket 00002: Unable to upload bank statement
+2026-12-15 11:17:00,376 [INFO] SUCCESS - Ticket 00002: Unable to upload bank statement
+2026-12-15 11:20:18,502 [WARNING] Ticket t: customer guidance contained internal details. Replaced with a generic sentence: 'Do not use "option 2".'
+2026-12-15 11:36:23,866 [WARNING] Ticket test: customer guidance contained internal details. Replaced with a generic sentence: 'Run the bank statement reconciliation post and check the house bank.'
+2026-12-15 11:36:23,866 [WARNING] Ticket test: customer guidance contained internal details. Replaced with a generic sentence: 'Please check the configuration in SPRO.'
+2026-12-15 11:36:23,866 [WARNING] Ticket test: customer guidance contained internal details. Replaced with a generic sentence: 'The batch job runs every night.'
+2026-12-15 11:36:23,866 [WARNING] Ticket test: customer guidance contained internal details. Replaced with a generic sentence: 'We will post the entry and adjust the number range.'
+2026-12-15 11:39:49,357 [INFO] Using https://api.groq.com/openai/v1 with model 'openai/gpt-oss-120b' (response_format=json_schema, no_think=False)
+2026-12-15 11:39:49,363 [INFO] Processing ticket 1 of 50...
+2026-12-15 11:39:57,262 [INFO] SUCCESS - Ticket 09179: User Access
+2026-12-15 11:39:57,263 [WARNING] Ticket 09179: removed unsupported step (40%): 'Ask the user to log out of the SAP system and log back in to refresh the authorizations.'
+2026-12-15 11:39:57,264 [INFO] Processing ticket 2 of 50...
+2026-12-15 11:39:59,672 [INFO] SUCCESS - Ticket 09113: Process 2 and 3 is not working
+2026-12-15 11:39:59,673 [WARNING] Ticket 09113: removed unsupported step (33%): 'Instruct the user to re-run the process after the configuration change.'
+2026-12-15 11:39:59,673 [WARNING] Ticket 09113: removed unsupported step (33%): 'After confirming the process runs successfully, revert the API/configuration to its original state.'
+2026-12-15 11:39:59,674 [WARNING] Ticket 09113: customer guidance contained internal details. Replaced with a generic sentence: 'We see that the PO creation is failing and are checking the item configuration in the purchase requisition to resolve the issue.'
+2026-12-15 11:39:59,677 [INFO] Processing ticket 3 of 50...
+2026-12-15 11:40:01,706 [INFO] SUCCESS - Ticket 09185: Billing error - Pricing error in document
+2026-12-15 11:40:01,708 [INFO] Processing ticket 4 of 50...
+2026-12-15 11:40:02,761 [WARNING] API error on ticket 09184: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:03,097 [WARNING] API error on ticket 09184: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:03,508 [WARNING] API error on ticket 09184: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:03,511 [INFO] Processing ticket 5 of 50...
+2026-12-15 11:40:03,815 [WARNING] API error on ticket 09178: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:04,127 [WARNING] API error on ticket 09178: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:04,393 [WARNING] API error on ticket 09178: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:04,394 [INFO] Processing ticket 6 of 50...
+2026-12-15 11:40:04,663 [WARNING] API error on ticket 09157: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:04,945 [WARNING] API error on ticket 09157: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:05,346 [WARNING] API error on ticket 09157: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:05,346 [INFO] Processing ticket 7 of 50...
+2026-12-15 11:40:05,663 [WARNING] API error on ticket 09143: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:05,973 [WARNING] API error on ticket 09143: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:06,236 [WARNING] API error on ticket 09143: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:06,236 [INFO] Processing ticket 8 of 50...
+2026-12-15 11:40:07,017 [WARNING] API error on ticket 09142: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:07,306 [WARNING] API error on ticket 09142: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:11,129 [INFO] SUCCESS - Ticket 09142: PMG ID: Remaining 2% Withholding Tax in Customer Open Items – Journal Entry 1400000069
+2026-12-15 11:40:11,131 [INFO] Processing ticket 9 of 50...
+2026-12-15 11:40:11,744 [WARNING] API error on ticket 09134: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:12,023 [WARNING] API error on ticket 09134: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:12,314 [WARNING] API error on ticket 09134: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:12,314 [INFO] Processing ticket 10 of 50...
+2026-12-15 11:40:12,623 [WARNING] API error on ticket 09126: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:13,458 [WARNING] API error on ticket 09126: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:13,851 [WARNING] API error on ticket 09126: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:13,851 [INFO] Processing ticket 11 of 50...
+2026-12-15 11:40:14,259 [WARNING] API error on ticket 09101: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:14,567 [WARNING] API error on ticket 09101: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:14,876 [WARNING] API error on ticket 09101: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:14,877 [INFO] Processing ticket 12 of 50...
+2026-12-15 11:40:15,181 [WARNING] API error on ticket 09086: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:15,491 [WARNING] API error on ticket 09086: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:15,796 [WARNING] API error on ticket 09086: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:15,796 [INFO] Processing ticket 13 of 50...
+2026-12-15 11:40:16,104 [WARNING] API error on ticket 09207: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:16,411 [WARNING] API error on ticket 09207: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:17,230 [WARNING] API error on ticket 09207: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:17,231 [INFO] Processing ticket 14 of 50...
+2026-12-15 11:40:18,060 [WARNING] API error on ticket 09200: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:20,242 [INFO] SUCCESS - Ticket 09200: AVYK900431-GL: 10010000 blocked for posting
+2026-12-15 11:40:20,243 [INFO] Processing ticket 15 of 50...
+2026-12-15 11:40:20,611 [WARNING] API error on ticket 09199: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:20,911 [WARNING] API error on ticket 09199: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:21,223 [WARNING] API error on ticket 09199: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:21,224 [INFO] Processing ticket 16 of 50...
+2026-12-15 11:40:21,534 [WARNING] API error on ticket 09198: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:21,837 [WARNING] API error on ticket 09198: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:22,144 [WARNING] API error on ticket 09198: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:22,145 [INFO] Processing ticket 17 of 50...
+2026-12-15 11:40:22,453 [WARNING] API error on ticket 09193: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:22,759 [WARNING] API error on ticket 09193: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:23,067 [WARNING] API error on ticket 09193: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:23,068 [INFO] Processing ticket 18 of 50...
+2026-12-15 11:40:23,377 [WARNING] API error on ticket 09191: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:23,684 [WARNING] API error on ticket 09191: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:25,771 [INFO] SUCCESS - Ticket 09191: Hide Vendor code on Sales Documents
+2026-12-15 11:40:25,772 [INFO] Processing ticket 19 of 50...
+2026-12-15 11:40:26,445 [WARNING] API error on ticket 09190: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:26,753 [WARNING] API error on ticket 09190: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:27,059 [WARNING] API error on ticket 09190: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:27,060 [INFO] Processing ticket 20 of 50...
+2026-12-15 11:40:27,368 [WARNING] API error on ticket 09189: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:27,676 [WARNING] API error on ticket 09189: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:27,982 [WARNING] API error on ticket 09189: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:27,982 [INFO] Processing ticket 21 of 50...
+2026-12-15 11:40:28,288 [WARNING] API error on ticket 09187: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:28,596 [WARNING] API error on ticket 09187: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:28,906 [WARNING] API error on ticket 09187: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:28,907 [INFO] Processing ticket 22 of 50...
+2026-12-15 11:40:29,215 [WARNING] API error on ticket 09183: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:29,520 [WARNING] API error on ticket 09183: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:29,824 [WARNING] API error on ticket 09183: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:29,825 [INFO] Processing ticket 23 of 50...
+2026-12-15 11:40:30,132 [WARNING] API error on ticket 09182: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:30,439 [WARNING] API error on ticket 09182: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:30,747 [WARNING] API error on ticket 09182: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:30,748 [INFO] Processing ticket 24 of 50...
+2026-12-15 11:40:31,054 [WARNING] API error on ticket 09181: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:31,361 [WARNING] API error on ticket 09181: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:31,669 [WARNING] API error on ticket 09181: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:31,670 [INFO] Processing ticket 25 of 50...
+2026-12-15 11:40:31,978 [WARNING] API error on ticket 09180: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:32,283 [WARNING] API error on ticket 09180: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:32,593 [WARNING] API error on ticket 09180: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:32,593 [INFO] Processing ticket 26 of 50...
+2026-12-15 11:40:32,897 [WARNING] API error on ticket 09177: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:33,204 [WARNING] API error on ticket 09177: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:33,525 [WARNING] API error on ticket 09177: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:33,526 [INFO] Processing ticket 27 of 50...
+2026-12-15 11:40:33,921 [WARNING] API error on ticket 09174: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:34,228 [WARNING] API error on ticket 09174: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:34,535 [WARNING] API error on ticket 09174: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:34,536 [INFO] Processing ticket 28 of 50...
+2026-12-15 11:40:34,844 [WARNING] API error on ticket 09173: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:35,149 [WARNING] API error on ticket 09173: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:35,453 [WARNING] API error on ticket 09173: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:35,454 [INFO] Processing ticket 29 of 50...
+2026-12-15 11:40:35,764 [WARNING] API error on ticket 09169: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:36,587 [WARNING] API error on ticket 09169: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:36,892 [WARNING] API error on ticket 09169: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:36,892 [INFO] Processing ticket 30 of 50...
+2026-12-15 11:40:38,832 [INFO] SUCCESS - Ticket 09165: New Customers in Customer Classification Refer #9126
+2026-12-15 11:40:38,833 [INFO] Processing ticket 31 of 50...
+2026-12-15 11:40:39,248 [WARNING] API error on ticket 09164: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:39,553 [WARNING] API error on ticket 09164: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:39,863 [WARNING] API error on ticket 09164: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:39,864 [INFO] Processing ticket 32 of 50...
+2026-12-15 11:40:40,171 [WARNING] API error on ticket 09163: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:40,476 [WARNING] API error on ticket 09163: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:40,775 [WARNING] API error on ticket 09163: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:40,775 [INFO] Processing ticket 33 of 50...
+2026-12-15 11:40:41,195 [WARNING] API error on ticket 09162: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:41,500 [WARNING] API error on ticket 09162: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:41,803 [WARNING] API error on ticket 09162: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:41,804 [INFO] Processing ticket 34 of 50...
+2026-12-15 11:40:42,118 [WARNING] API error on ticket 09161: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:42,421 [WARNING] API error on ticket 09161: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:42,728 [WARNING] API error on ticket 09161: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:42,728 [INFO] Processing ticket 35 of 50...
+2026-12-15 11:40:43,040 [WARNING] API error on ticket 09160: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:43,343 [WARNING] API error on ticket 09160: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:43,649 [WARNING] API error on ticket 09160: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:43,650 [INFO] Processing ticket 36 of 50...
+2026-12-15 11:40:44,058 [WARNING] API error on ticket 09155: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:44,368 [WARNING] API error on ticket 09155: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:44,674 [WARNING] API error on ticket 09155: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:44,675 [INFO] Processing ticket 37 of 50...
+2026-12-15 11:40:44,980 [WARNING] API error on ticket 09145: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:45,287 [WARNING] API error on ticket 09145: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:45,596 [WARNING] API error on ticket 09145: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:45,596 [INFO] Processing ticket 38 of 50...
+2026-12-15 11:40:45,905 [WARNING] API error on ticket 09140: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:46,211 [WARNING] API error on ticket 09140: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:46,519 [WARNING] API error on ticket 09140: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:46,520 [INFO] Processing ticket 39 of 50...
+2026-12-15 11:40:46,822 [WARNING] API error on ticket 09139: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:47,131 [WARNING] API error on ticket 09139: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:47,439 [WARNING] API error on ticket 09139: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:47,439 [INFO] Processing ticket 40 of 50...
+2026-12-15 11:40:47,745 [WARNING] API error on ticket 09133: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:48,053 [WARNING] API error on ticket 09133: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:48,361 [WARNING] API error on ticket 09133: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:48,362 [INFO] Processing ticket 41 of 50...
+2026-12-15 11:40:48,667 [WARNING] API error on ticket 09130: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:48,975 [WARNING] API error on ticket 09130: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:49,281 [WARNING] API error on ticket 09130: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:49,281 [INFO] Processing ticket 42 of 50...
+2026-12-15 11:40:49,583 [WARNING] API error on ticket 09127: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:49,895 [WARNING] API error on ticket 09127: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:50,204 [WARNING] API error on ticket 09127: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:50,205 [INFO] Processing ticket 43 of 50...
+2026-12-15 11:40:50,612 [WARNING] API error on ticket 09116: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:50,920 [WARNING] API error on ticket 09116: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:51,227 [WARNING] API error on ticket 09116: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:51,227 [INFO] Processing ticket 44 of 50...
+2026-12-15 11:40:51,535 [WARNING] API error on ticket 09111: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:51,841 [WARNING] API error on ticket 09111: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:52,151 [WARNING] API error on ticket 09111: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:52,151 [INFO] Processing ticket 45 of 50...
+2026-12-15 11:40:52,457 [WARNING] API error on ticket 09110: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:52,765 [WARNING] API error on ticket 09110: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:53,071 [WARNING] API error on ticket 09110: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:53,071 [INFO] Processing ticket 46 of 50...
+2026-12-15 11:40:53,377 [WARNING] API error on ticket 09108: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:53,684 [WARNING] API error on ticket 09108: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:53,996 [WARNING] API error on ticket 09108: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:53,996 [INFO] Processing ticket 47 of 50...
+2026-12-15 11:40:54,402 [WARNING] API error on ticket 09104: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:54,708 [WARNING] API error on ticket 09104: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:55,023 [WARNING] API error on ticket 09104: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:55,023 [INFO] Processing ticket 48 of 50...
+2026-12-15 11:40:55,322 [WARNING] API error on ticket 09100: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:55,631 [WARNING] API error on ticket 09100: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:55,937 [WARNING] API error on ticket 09100: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:55,937 [INFO] Processing ticket 49 of 50...
+2026-12-15 11:40:56,249 [WARNING] API error on ticket 09099: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:56,551 [WARNING] API error on ticket 09099: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:56,875 [WARNING] API error on ticket 09099: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:56,876 [INFO] Processing ticket 50 of 50...
+2026-12-15 11:40:57,268 [WARNING] API error on ticket 09097: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:57,576 [WARNING] API error on ticket 09097: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:57,884 [WARNING] API error on ticket 09097: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:40:57,890 [INFO] Done. Saved 7 new articles to 'kb_draft'.
+2026-12-15 11:40:57,890 [INFO] Some tickets were not saved. See 'failed_tickets_first50.txt'. Re-run to retry them.
+2026-12-15 11:41:25,985 [INFO] Using https://api.groq.com/openai/v1 with model 'openai/gpt-oss-120b' (response_format=json_schema, no_think=False)
+2026-12-15 11:41:25,990 [INFO] 7 articles already in 'kb_draft'. Tickets with an existing file are skipped.
+2026-12-15 11:41:25,991 [INFO] Processing ticket 4 of 50...
+2026-12-15 11:41:30,139 [INFO] SUCCESS - Ticket 09184: Sales order is blocked for delivery: No Export Documents
+2026-12-15 11:41:30,140 [WARNING] Ticket 09184: removed unsupported step (40%): 'Open the sales order in change mode.'
+2026-12-15 11:41:30,141 [INFO] Processing ticket 5 of 50...
+2026-12-15 11:41:32,945 [INFO] SUCCESS - Ticket 09178: process 2 not working for so160
+2026-12-15 11:41:32,946 [WARNING] Ticket 09178: removed unsupported step (27%): 'Create a new sales order with the correct data, ensuring only one purchase requisition is generated.'
+2026-12-15 11:41:32,946 [WARNING] Ticket 09178: removed unsupported step (33%): 'Run Process 2 again to generate the purchase order successfully.'
+2026-12-15 11:41:32,947 [INFO] Processing ticket 6 of 50...
+2026-12-15 11:41:36,426 [INFO] SUCCESS - Ticket 09157: Error: Incomplete Sales Order
+2026-12-15 11:41:36,427 [WARNING] Ticket 09157: customer guidance contained internal details. Replaced with a generic sentence: 'We understand the sales order cannot be completed because a required tax condition is missing. We will review the tax configuration and get back to you with a solution.'
+2026-12-15 11:41:36,428 [INFO] Processing ticket 7 of 50...
+2026-12-15 11:41:36,774 [WARNING] Rate limited on ticket 09143; waiting 60s before retrying.
+2026-12-15 11:42:36,775 [WARNING] API error on ticket 09143: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:52:36,793 [WARNING] Timeout on ticket 09143 (attempt 2/3).
+2026-12-15 11:52:39,431 [INFO] SUCCESS - Ticket 09143: PMG ID: Balance Differences Between Ledger 0L and Ledger 2L – April Opening Balances
+2026-12-15 11:52:39,432 [INFO] Processing ticket 9 of 50...
+2026-12-15 11:52:42,765 [INFO] SUCCESS - Ticket 09134: Need help to Post FA and Depreciation adjustments to matched with our legacy system.
+2026-12-15 11:52:42,767 [INFO] Processing ticket 10 of 50...
+2026-12-15 11:52:42,912 [WARNING] Rate limited on ticket 09126; waiting 60s before retrying.
+2026-12-15 11:53:42,912 [WARNING] API error on ticket 09126: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:53:45,803 [INFO] SUCCESS - Ticket 09126: New Customers in Customer Classification
+2026-12-15 11:53:45,804 [INFO] Processing ticket 11 of 50...
+2026-12-15 11:53:49,370 [INFO] SUCCESS - Ticket 09101: Clarification on Supplier Down Payment Clearing - Journal Entry 1500001001 seems to be incorrect
+2026-12-15 11:53:49,372 [INFO] Processing ticket 12 of 50...
+2026-12-15 11:53:49,573 [WARNING] Rate limited on ticket 09086; waiting 60s before retrying.
+2026-12-15 11:54:49,573 [WARNING] API error on ticket 09086: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:54:52,040 [INFO] SUCCESS - Ticket 09086: Sales order items & Incoming Sales orders report loading error
+2026-12-15 11:54:52,041 [INFO] Processing ticket 13 of 50...
+2026-12-15 11:54:54,791 [INFO] SUCCESS - Ticket 09207: Run costing for Production new part
+2026-12-15 11:54:54,792 [WARNING] Ticket 09207: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you are unable to unlock the marking step after running the cost estimate. We will review the configuration and get back to you with a solution.'
+2026-12-15 11:54:54,792 [INFO] Processing ticket 15 of 50...
+2026-12-15 11:54:57,687 [INFO] SUCCESS - Ticket 09199: User Access and Roles
+2026-12-15 11:54:57,688 [WARNING] Ticket 09199: removed unsupported step (33%): 'If access is still missing, re-assign the role(s) and allow a short propagation period before testing again.'
+2026-12-15 11:54:57,689 [INFO] Processing ticket 16 of 50...
+2026-12-15 11:54:57,871 [WARNING] Rate limited on ticket 09198; waiting 60s before retrying.
+2026-12-15 11:55:57,871 [WARNING] API error on ticket 09198: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:56:00,653 [INFO] SUCCESS - Ticket 09198: TR from customised tenant
+2026-12-15 11:56:00,653 [WARNING] Ticket 09198: customer guidance contained internal details. Replaced with a generic sentence: 'We understand that after the transport you noticed a missing component and will review the situation to ensure everything is functioning correctly.'
+2026-12-15 11:56:00,654 [INFO] Processing ticket 17 of 50...
+2026-12-15 11:56:02,594 [INFO] SUCCESS - Ticket 09193: Manage Posting Period
+2026-12-15 11:56:02,596 [WARNING] Ticket 09193: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you want to confirm that no recurring period-closing jobs are configured for the MM posting period. We will review the scheduled jobs in the Close Period for Product Master app and get back to you with our findings.'
+2026-12-15 11:56:02,596 [INFO] Processing ticket 19 of 50...
+2026-12-15 11:56:05,256 [INFO] SUCCESS - Ticket 09190: PMG ID: Retrigger-Service Entry Sheet Approval / Service Entry Sheet Approval Release Workflow Error
+2026-12-15 11:56:05,258 [INFO] Processing ticket 20 of 50...
+2026-12-15 11:56:05,460 [WARNING] Rate limited on ticket 09189; waiting 60s before retrying.
+2026-12-15 11:57:05,461 [WARNING] API error on ticket 09189: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:57:06,905 [INFO] SUCCESS - Ticket 09189: TR from customised tenant
+2026-12-15 11:57:06,906 [WARNING] Ticket 09189: customer guidance contained internal details. Replaced with a generic sentence: 'We have received your request to move the transport request to the Production and Test tenants and will verify that everything is working as expected.'
+2026-12-15 11:57:06,906 [INFO] Processing ticket 21 of 50...
+2026-12-15 11:57:08,437 [INFO] SUCCESS - Ticket 09187: TR from customised tenant
+2026-12-15 11:57:08,438 [WARNING] Ticket 09187: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you would like us to verify that the transport request has been applied correctly. We will review the changes in the test and production tenants and get back to you.'
+2026-12-15 11:57:08,439 [INFO] Processing ticket 22 of 50...
+2026-12-15 11:57:10,596 [INFO] SUCCESS - Ticket 09183: Unable to post the G/L manual clearing transaction
+2026-12-15 11:57:10,597 [WARNING] Ticket 09183: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you are unable to post the manual G/L clearing transaction. This can happen when the required exchange rate difference accounts are not set up. We will review the configuration and get back to you.'
+2026-12-15 11:57:10,598 [INFO] Processing ticket 23 of 50...
+2026-12-15 11:57:10,792 [WARNING] Rate limited on ticket 09182; waiting 60s before retrying.
+2026-12-15 11:58:10,792 [WARNING] API error on ticket 09182: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:58:12,642 [INFO] SUCCESS - Ticket 09182: cannot find "Manage Tax Rate-Sale" in SAP
+2026-12-15 11:58:12,644 [INFO] Processing ticket 24 of 50...
+2026-12-15 11:58:14,076 [INFO] SUCCESS - Ticket 09181: AVYK900423: New G/L 11001300 creation
+2026-12-15 11:58:14,077 [INFO] Processing ticket 25 of 50...
+2026-12-15 11:58:16,532 [INFO] SUCCESS - Ticket 09180: Transfer AuC to Asset for Company code 2210
+2026-12-15 11:58:16,533 [INFO] Processing ticket 26 of 50...
+2026-12-15 11:58:16,774 [WARNING] Rate limited on ticket 09177; waiting 60s before retrying.
+2026-12-15 11:59:16,774 [WARNING] API error on ticket 09177: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 11:59:19,411 [INFO] SUCCESS - Ticket 09177: Customised Tenant
+2026-12-15 11:59:19,413 [INFO] Processing ticket 27 of 50...
+2026-12-15 11:59:20,954 [INFO] SUCCESS - Ticket 09174: PMG ID: Mandatory Condition TID1 Missing in Sales Quotation IDQ0002909
+2026-12-15 11:59:20,955 [WARNING] Ticket 09174: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you are seeing a pricing error due to a missing tax condition. Our team is reviewing the configuration and will get back to you shortly.'
+2026-12-15 11:59:20,956 [INFO] Processing ticket 28 of 50...
+2026-12-15 11:59:23,004 [INFO] SUCCESS - Ticket 09173: JE attachement and field
+2026-12-15 11:59:23,005 [INFO] Processing ticket 29 of 50...
+2026-12-15 11:59:23,199 [WARNING] Rate limited on ticket 09169; waiting 60s before retrying.
+2026-12-15 12:00:23,200 [WARNING] API error on ticket 09169: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 12:00:24,549 [INFO] SUCCESS - Ticket 09169: TR from customised tenant
+2026-12-15 12:00:24,550 [WARNING] Ticket 09169: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you are having trouble releasing a transport request. Our team will review the request and your authorizations and will follow up with you shortly.'
+2026-12-15 12:00:24,551 [INFO] Processing ticket 31 of 50...
+2026-12-15 12:00:26,758 [INFO] SUCCESS - Ticket 09164: AVYK900418 - Create a new G/L account
+2026-12-15 12:00:26,759 [INFO] Processing ticket 32 of 50...
+2026-12-15 12:00:28,947 [INFO] SUCCESS - Ticket 09163: Customer Portal Report - Data Mismatch Issue for Mui and Lewis
+2026-12-15 12:00:28,948 [INFO] Processing ticket 33 of 50...
+2026-12-15 12:00:31,500 [INFO] SUCCESS - Ticket 09162: Custom Fields for VA Supplier Integration
+2026-12-15 12:00:31,501 [WARNING] Ticket 09162: customer guidance contained internal details. Replaced with a generic sentence: 'We see that you are receiving a validation message when trying to save the supplier master after enabling SendToVA. This typically occurs when required fields in the VA Supplier Account have not been completed. We will investigate the configuration and get back to you shortly.'
+2026-12-15 12:00:31,502 [INFO] Processing ticket 34 of 50...
+2026-12-15 12:00:31,702 [WARNING] Rate limited on ticket 09161; waiting 60s before retrying.
+2026-12-15 12:01:31,702 [WARNING] API error on ticket 09161: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 12:01:35,295 [INFO] SUCCESS - Ticket 09161: PMG CN - approval notification.
+2026-12-15 12:01:35,296 [WARNING] Ticket 09161: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you would like email notifications for Purchase Order approvals to be set up for your China entity. We will review the current configuration and work on enabling the notifications.'
+2026-12-15 12:01:35,296 [INFO] Processing ticket 35 of 50...
+2026-12-15 12:01:38,673 [INFO] SUCCESS - Ticket 09160: SAP Receipt Form
+2026-12-15 12:01:38,674 [INFO] Processing ticket 36 of 50...
+2026-12-15 12:01:41,235 [INFO] SUCCESS - Ticket 09155: Tax issue for Taiwan company code
+2026-12-15 12:01:41,237 [WARNING] Ticket 09155: customer guidance contained internal details. Replaced with a generic sentence: 'We understand you are experiencing issues posting tax transactions for the Taiwan company code and will review the configuration and journal entries to determine the cause.'
+2026-12-15 12:01:41,237 [INFO] Processing ticket 37 of 50...
+2026-12-15 12:01:43,486 [INFO] SUCCESS - Ticket 09145: Item Text - Pick/Pack Instructions field
+2026-12-15 12:01:43,487 [WARNING] Ticket 09145: removed unsupported step (44%): 'Mark any existing pick list as "Completed" to allow a new form instance to be generated.'
+2026-12-15 12:01:43,488 [INFO] Processing ticket 38 of 50...
+2026-12-15 12:01:43,696 [WARNING] Rate limited on ticket 09140; waiting 60s before retrying.
+2026-12-15 12:02:43,696 [WARNING] API error on ticket 09140: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+2026-12-15 12:02:47,999 [INFO] SUCCESS - Ticket 09140: The PO print form is missing the Branch information (Ref: 9099)
+2026-12-15 12:02:48,000 [WARNING] Ticket 09140: customer guidance contained internal details. Replaced with a generic sentence: 'We understand the purchase order print form is currently missing the required Branch information. We will review the configuration and add the necessary field to meet the tax requirements.'
+2026-12-15 12:02:48,001 [INFO] Processing ticket 39 of 50...
+2026-12-15 12:02:50,861 [INFO] SUCCESS - Ticket 09139: RPA Recon Order Classification
+2026-12-15 12:02:50,862 [WARNING] Ticket 09139: customer guidance contained internal details. Replaced with a generic sentence: 'We see that postings are being created for storage locations marked for deletion, and you expect an error to be raised. Our team is investigating the configuration and will apply a fix to ensure the system blocks such postings as required.'
+2026-12-15 12:02:50,863 [INFO] Processing ticket 40 of 50...
+2026-12-15 12:02:53,528 [INFO] SUCCESS - Ticket 09133: Unassigned Accounts
+2026-12-15 12:02:53,530 [INFO] Processing ticket 41 of 50...
+2026-12-15 12:02:53,733 [WARNING] Rate limited on ticket 09130; waiting 60s before retrying.
+2026-12-15 12:04:14,106 [INFO] Using http://localhost:1234/v1 with model 'gpt-oss-20b' (response_format=json_schema, no_think=False)
+2026-12-15 12:04:14,109 [INFO] 40 articles already in 'kb_draft'. Tickets with an existing file are skipped.
+2026-12-15 12:04:14,112 [INFO] Processing ticket 41 of 50...
+2026-12-15 12:07:01,482 [INFO] SUCCESS - Ticket 09130: Unable to post manually/Journal, missing cost element
+2026-12-15 12:07:01,501 [WARNING] Ticket 09130: customer guidance contained internal details. Replaced with a generic sentence: 'It looks like the posting issue is caused by the configuration of the G/L account type, which restricts cost center entry. We will review the account settings and suggest an appropriate solution.'
+2026-12-15 12:07:01,572 [INFO] Processing ticket 42 of 50...
+2026-12-15 12:09:02,247 [INFO] SUCCESS - Ticket 09127: China - PO Rounding, PO Amount, Scroll Bar & Notification Message
+2026-12-15 12:09:02,266 [INFO] Processing ticket 43 of 50...
+2026-12-15 12:11:56,976 [INFO] SUCCESS - Ticket 09116: Closed period for Oct but transaction still able posted
+2026-12-15 12:11:56,999 [INFO] Processing ticket 44 of 50...
+2026-12-15 12:14:35,906 [INFO] SUCCESS - Ticket 09111: TR from customised tenant
+2026-12-15 12:14:35,908 [WARNING] Ticket 09111: removed unsupported step (43%): 'Confirmed that all functions are working as expected in both environments.'
+2026-12-15 12:14:35,908 [WARNING] Ticket 09111: customer guidance contained internal details. Replaced with a generic sentence: 'Thank you for confirming that the transport request has been delivered. We will review the updated guide and ensure everything is functioning correctly.'
+2026-12-15 12:14:35,926 [INFO] Processing ticket 45 of 50...
+2026-12-15 12:16:13,567 [INFO] SUCCESS - Ticket 09110: Closed October to December 2025 Posting Periods
+2026-12-15 12:16:13,569 [WARNING] Ticket 09110: customer guidance contained internal details. Replaced with a generic sentence: 'It appears that the posting periods for October–December 2025 have been closed and cannot accept postings at this time. We will investigate and get back to you with an update.'
+2026-12-15 12:16:13,588 [INFO] Processing ticket 46 of 50...
+2026-12-15 12:18:45,131 [INFO] SUCCESS - Ticket 09108: New User - RPA Process Authorization
+2026-12-15 12:18:45,150 [INFO] Processing ticket 47 of 50...
+2026-12-15 12:21:31,533 [INFO] SUCCESS - Ticket 09104: Clarification on GR/IR Account Clearing Process
+2026-12-15 12:21:31,536 [WARNING] Ticket 09104: customer guidance contained internal details. Replaced with a generic sentence: 'It looks like the open items are still present because the automatic clearing process has not been run or set up for your company code and account. We’ll look into this configuration and help you enable the clearing so that the GR/IR balance is properly reconciled.'
+2026-12-15 12:21:31,554 [INFO] Processing ticket 48 of 50...
+2026-12-15 12:23:18,989 [INFO] SUCCESS - Ticket 09100: TR from customised tenant
+2026-12-15 12:23:18,991 [WARNING] Ticket 09100: customer guidance contained internal details. Replaced with a generic sentence: 'Thank you for your message. We will check whether the transport GVEK901805 was successfully delivered to the Test and Production tenants and confirm that all functionality is working as expected.'
+2026-12-15 12:23:19,010 [INFO] Processing ticket 49 of 50...
+2026-12-15 12:32:08,852 [INFO] Using http://localhost:1234/v1 with model 'gpt-oss-20b' (response_format=json_schema, no_think=False)
+2026-12-15 12:32:08,868 [INFO] 48 articles already in 'kb_draft'. Tickets with an existing file are skipped.
+2026-12-15 12:32:08,871 [INFO] Processing ticket 49 of 50...
+2026-12-15 12:35:23,391 [INFO] SUCCESS - Ticket 09099: The PO print form is missing the Branch information.
+2026-12-15 12:35:23,430 [INFO] Processing ticket 50 of 50...
+2026-12-15 12:38:22,682 [INFO] SUCCESS - Ticket 09097: ZSOR report without PO info
+2026-12-15 12:38:22,691 [INFO] Done. Saved 2 new articles to 'kb_draft'.
+2026-12-15 12:38:22,691 [INFO] Some tickets were not saved. See 'failed_tickets_first50.txt'. Re-run to retry them.
+2026-12-15 12:42:35,518 [INFO] Using http://localhost:1234/v1 with model 'gpt-oss-20b' (response_format=json_schema, no_think=False)
+2026-12-15 12:42:35,522 [INFO] 4 articles already in 'kb_draft'. Tickets with an existing file are skipped.
+2026-12-15 12:42:35,523 [INFO] Processing ticket 1 of 10...
+2026-12-15 12:45:17,324 [INFO] SUCCESS - Ticket 09096: Project Enterprise Access Error
+2026-12-15 12:45:17,349 [INFO] Processing ticket 2 of 10...
+2026-12-15 12:48:36,994 [INFO] SUCCESS - Ticket 09095: Multiple Withholding Tax Assignments
+2026-12-15 12:48:36,996 [WARNING] Ticket 09095: customer guidance contained internal details. Replaced with a generic sentence: 'Thank you for letting us know that you need to assign multiple withholding tax rates to suppliers. We will review your configuration and get back to you with next steps.'
+2026-12-15 12:48:37,027 [INFO] Processing ticket 3 of 10...
+2026-12-15 12:51:24,440 [INFO] SUCCESS - Ticket 09094: TR from customised tenant
+2026-12-15 12:51:24,463 [INFO] Processing ticket 4 of 10...
+2026-12-15 12:54:20,372 [INFO] SUCCESS - Ticket 09093: Error run Revenue Recognition
+2026-12-15 12:54:20,393 [INFO] Processing ticket 5 of 10...
+2026-12-15 12:58:49,034 [INFO] SUCCESS - Ticket 09092: Guidance on Recording of SGD Purchased from Mizuho Bank Using USD
+2026-12-15 12:58:49,038 [WARNING] Ticket 09092: customer guidance contained internal details. Replaced with a generic sentence: 'It sounds like you are trying to record a foreign currency purchase using two different bank accounts. This can be done by posting the payments separately and using an intermediary clearing account, which will keep your bank balances in sync.'
+2026-12-15 12:58:49,068 [INFO] Processing ticket 6 of 10...
+2026-12-15 13:04:16,182 [INFO] SUCCESS - Ticket 09091: Issue with Service Entry Sheet Approval – Automatic Release Workflow Error
+2026-12-15 13:04:16,235 [INFO] Processing ticket 7 of 10...
+2026-12-15 13:07:23,711 [INFO] SUCCESS - Ticket 09087: Create new material
+2026-12-15 13:07:23,753 [INFO] Processing ticket 8 of 10...
+2026-12-15 13:13:15,115 [INFO] SUCCESS - Ticket 09084: User SAMPSON.LOW
+2026-12-15 13:13:15,145 [INFO] Processing ticket 9 of 10...
+2026-12-15 13:19:25,311 [INFO] SUCCESS - Ticket 09082: Vanguard/SAP System Recovery Plan – RTO and RPO for Cloud System
+2026-12-15 13:19:25,348 [INFO] Processing ticket 10 of 10...
+2026-12-15 13:22:56,736 [INFO] Using http://localhost:1234/v1 with model 'gpt-oss-20b' (response_format=json_schema, no_think=False)
+2026-12-15 13:22:56,743 [INFO] 13 articles already in 'kb_draft'. Tickets with an existing file are skipped.
+2026-12-15 13:22:56,744 [INFO] Processing ticket 10 of 10...
+2026-12-15 13:30:19,010 [INFO] SUCCESS - Ticket 09080: Create new user ID
+2026-12-15 13:30:19,021 [INFO] Done. Saved 1 new articles to 'kb_draft'.

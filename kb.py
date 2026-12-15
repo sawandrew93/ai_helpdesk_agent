@@ -119,17 +119,8 @@ def parse_entry(path):
 
 
 def load_entries():
-    entries, ignored = [], 0
-    for path in sorted(glob.glob(os.path.join(KB_DIR, "*.md"))):
-        entry = parse_entry(path)
-        if entry["status"] == "approved":
-            entries.append(entry)
-        else:
-            ignored += 1
-    if ignored:
-        print(f"kb: ignored {ignored} file(s) that are not 'status: approved'")
-    return entries
-
+    """Everything in kb/ is live. Entries are approved by moving them there (see approve.py)."""
+    return [parse_entry(p) for p in sorted(glob.glob(os.path.join(KB_DIR, "*.md")))]
 
 def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
@@ -167,6 +158,21 @@ if not ENTRIES:
 EMB = embed_documents([f"{e['title']}\n{e['symptoms']}\n{e['error_text']}".strip() for e in ENTRIES])
 NORM_ERRORS = [norm(e["error_text"]) for e in ENTRIES]
 print(f"kb: {len(ENTRIES)} approved entries loaded (embedding model: {MODEL_ID})")
+
+
+def reload_kb():
+    """Re-read kb/ and refresh the in-memory index in place, so a long-running watcher picks up
+    newly approved entries without a restart. Keeps the old index if anything fails."""
+    global ENTRIES, EMB, NORM_ERRORS
+    entries = load_entries()
+    if not entries:
+        print("kb: reload skipped, no entries in kb/ (keeping current index)")
+        return False
+    emb = embed_documents([f"{e['title']}\n{e['symptoms']}\n{e['error_text']}".strip() for e in entries])
+    ENTRIES, EMB = entries, emb
+    NORM_ERRORS = [norm(e["error_text"]) for e in ENTRIES]
+    print(f"kb: {len(ENTRIES)} approved entries loaded (embedding model: {MODEL_ID})")
+    return True
 
 
 def search(query, k=3, min_score=None, margin=None):

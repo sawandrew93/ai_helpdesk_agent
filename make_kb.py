@@ -341,14 +341,18 @@ INTERNAL_HINT = re.compile(
     r"\b[A-Z]{1,4}-\d{2,3}[A-Z]?\b"
     r"|\b[A-Z]{2,5}\d{1,3}[A-Z]?\b"
     r'|"[^"]{2,}"|\u201c[^\u201d]{2,}\u201d'
-    r"|(?i:\b(?:transports?|customizing|spro|master data|t-?codes?)\b)")
+    r"|(?i:\b(?:transports?|customizing|spro|master data|t-?codes?|house banks?|number ranges?|"
+    r"posting periods?|clearing accounts?|configurations?|batch jobs?|background (?:jobs?|processing))\b)")
 
 
 def safe_reply_guidance(value, ticket_number):
     """Customer-facing guidance: no internal details, always ends with the fixed guardrail."""
     text = as_text(value, default="")
-    # The guardrail sentence is added below, so remove any version the model wrote itself
-    text = re.sub(r"[^.!?]*\b(?:timelines?|internal steps)\b[^.!?]*[.!?]?\s*", "", text, flags=re.I).strip()
+    # The guardrail sentence is added below, so remove any version the model wrote itself:
+    # sentences about timelines or internal steps, and sentences that promise a time.
+    text = re.sub(r"[^.!?]*\b(?:timelines?|internal steps)\b[^.!?]*[.!?]?\s*", "", text, flags=re.I)
+    text = re.sub(r"[^.!?]*\b(?:within|in|after|by|in about|in roughly)\b[^.!?]*\b\d+\s*(?:minutes?|hours?|days?|weeks?)\b[^.!?]*[.!?]?\s*",
+                  "", text, flags=re.I).strip()
     if not text or INTERNAL_HINT.search(text):
         if text:
             logging.warning(f"Ticket {ticket_number}: customer guidance contained internal details. "
@@ -472,6 +476,9 @@ def process_ticket(index, row, session, config, failed_file):
                 payload.pop("response_format")
                 config["response_format"] = "none"
                 continue
+            if status == 429 and attempt < MAX_RETRIES - 1:
+                logging.warning(f"Rate limited on ticket {ticket_number}; waiting 60s before retrying.")
+                time.sleep(60)
             logging.warning(f"API error on ticket {ticket_number}: {e}")
             if attempt == MAX_RETRIES - 1:
                 log_failed(failed_file, ticket_number, title, f"API error: {e}")
@@ -564,7 +571,7 @@ def ask_required(prompt):
 def resolve_settings(args):
     """Base URL, API key and model: command line > .env > prompt."""
     local = False
-    base_url = args.base_url
+    base_url = args.base_url or os.getenv("API_BASE_URL")
     if not base_url:
         print("\n--- Select server ---\n1. Remote HTTPS\n2. Local HTTP (no SSL)")
         while True:
